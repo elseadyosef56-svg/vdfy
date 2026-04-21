@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="شركة المصدر للمواد الغذائية – موطن الجودة الفاخر. نقدم أجود المنتجات الغذائية في ليبيا منذ 2022." />
+  <meta property="og:title" content="المصدر للمواد الغذائية – موطن الجودة الفاخر" />
+  <meta property="og:description" content="أفضل المنتجات الغذائية في ليبيا – الأرز، السكر، المعكرونة وأكثر." />
+  <meta property="og:type" content="website" />
+  <title>المصدر للمواد الغذائية – موطن الجودة الفاخر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════ NAVBAR ══════════════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="القائمة الرئيسية">
+    <a href="index.html" class="nav-brand" aria-label="الصفحة الرئيسية">
+      <img src="assets/images/logo.png" alt="شعار المصدر للمواد الغذائية" class="nav-logo" width="40" height="40" />
+      <div class="nav-brand-text">
+        <span class="nav-brand-name">المصدر الغذائي</span>
+        <span class="nav-brand-sub">Al-Masdar Food Company</span>
+      </div>
+    </a>
+
+    <div class="nav-links" role="menubar">
+      <a href="index.html"    class="nav-link active" role="menuitem" id="nav-home">الرئيسية</a>
+      <a href="products.html" class="nav-link"        role="menuitem" id="nav-products">المنتجات</a>
+      <a href="contact.html"  class="nav-link"        role="menuitem" id="nav-contact">تواصل معنا</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="قائمة التنقل">
+    <a href="index.html"    class="mobile-nav-link active" id="m-home">🏠 الرئيسية</a>
+    <a href="products.html" class="mobile-nav-link"        id="m-products">📦 المنتجات</a>
+    <a href="contact.html"  class="mobile-nav-link"        id="m-contact">📞 تواصل معنا</a>
+  </div>
+
+  <!-- ══════════════════ HERO ══════════════════ -->
+  <section class="hero" id="hero" aria-labelledby="hero-title">
+    <div class="hero-bg"></div>
+
+    <!-- Floating particles -->
+    <div class="hero-particles" aria-hidden="true" id="particles-container"></div>
+
+    <div class="hero-content">
+      <div class="hero-logo-wrap" aria-hidden="true">
+        <img
+          src="assets/images/logo.png"
+          alt="شعار المصدر للمواد الغذائية"
+          class="hero-logo"
+          width="80" height="80"
+          loading="eager"
+        />
+      </div>
+
+      <div class="hero-badge" aria-label="منذ عام 2022">تأسست عام 2022 • ليبيا</div>
+
+      <h1 class="hero-title" id="hero-title">موطن الجودة… الفاخر</h1>
+      <p class="hero-desc">
+        نقدم أجود المنتجات الغذائية لليبيا بمعايير جودة عالمية —
+        من الحبوب إلى السكر والمعكرونة، كل منتج يحمل بصمة الفخامة.
+      </p>
+
+      <div class="hero-actions">
+        <a href="products.html" class="btn btn-primary" id="hero-cta-products">
+          استكشف المنتجات
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path fill-rule="evenodd" d="M11.354 8.354a.5.5 0 000-.708L7.56 3.854a.5.5 0 10-.708.708L10.293 8l-3.44 3.438a.5.5 0 00.708.708l3.793-3.793z"/>
+          </svg>
+        </a>
+        <a href="contact.html" class="btn btn-outline" id="hero-cta-contact">تواصل معنا</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <div class="stats-bar" aria-label="إحصائيات الشركة">
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="2022" id="stat-year">2022</div>
+      <div class="stat-label">سنة التأسيس</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <div class="stat-number" data-target="4" id="stat-products">4+</div>
+      <div class="stat-label">منتج مميز</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <div class="stat-number" id="stat-quality">100%</div>
+      <div class="stat-label">جودة مضمونة</div>
+    </div>
+  </div>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- ══════════════════ ABOUT ══════════════════ -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">من نحن</div>
+        <h2 class="section-title" id="about-title">شركة رائدة في المواد الغذائية</h2>
+        <p class="section-subtitle">نسعى للتميز في كل تفصيل من إنتاجنا وتوزيعنا عبر ليبيا</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card reveal" id="about-card-1">
+          <div class="about-icon" aria-hidden="true">🏭</div>
+          <div>
+            <h3 class="about-card-title">تأسيس راسخ</h3>
+            <p class="about-card-text">
+              تأسست شركة المصدر للمواد الغذائية عام 2022 في مدينة الزاوية بليبيا، لتضع معادلة جديدة في قطاع الأغذية.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-card reveal reveal-delay-1" id="about-card-2">
+          <div class="about-icon" aria-hidden="true">🌟</div>
+          <div>
+            <h3 class="about-card-title">جودة لا تُنافَس</h3>
+            <p class="about-card-text">
+              نختار خامات من أعلى الدرجات العالمية لنضمن لك منتجاً يليق بمائدتك ويحمل قيمة حقيقية.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-card reveal reveal-delay-2" id="about-card-3">
+          <div class="about-icon" aria-hidden="true">🚚</div>
+          <div>
+            <h3 class="about-card-title">توزيع شامل</h3>
+            <p class="about-card-text">
+              شبكة توزيع واسعة تمتد في أنحاء ليبيا لضمان وصول منتجاتنا الفاخرة إلى كل بيت وكل متجر.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- ══════════════════ PRODUCTS PREVIEW ══════════════════ -->
+  <section class="section section-alt" id="products-preview" aria-labelledby="products-preview-title">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">منتجاتنا</div>
+        <h2 class="section-title" id="products-preview-title">تشكيلة منتجاتنا الفاخرة</h2>
+        <p class="section-subtitle">كل منتج يمثل التزامنا بالجودة والقيمة لعملائنا في ليبيا</p>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <article class="product-card reveal" id="prod-preview-1">
+          <div class="product-img-wrap">
+            <img
+              src="assets/images/rice-premium.jpg"
+              alt="أرز أبيض فاخر الفاخر 900 غ"
+              class="product-img"
+              loading="lazy"
+              width="400" height="220"
+            />
+            <span class="product-badge">فاخر</span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">أرز أبيض فاخر</h3>
+            <p class="product-desc">أرز أبيض درجة أولى بحجم 900 غ، طعم لا يُوصف ونضج مثالي في كل طبخة.</p>
+            <a href="products.html" class="product-arrow" aria-label="عرض تفاصيل أرز أبيض فاخر">
+              عرض التفاصيل
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card reveal reveal-delay-1" id="prod-preview-2">
+          <div class="product-img-wrap">
+            <img
+              src="assets/images/rice-small.jpg"
+              alt="أرز أبيض عبوات صغيرة الفاخر"
+              class="product-img"
+              loading="lazy"
+              width="400" height="220"
+            />
+            <span class="product-badge">اقتصادي</span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">أرز أبيض – عبوة صغيرة</h3>
+            <p class="product-desc">عبوات صغيرة مريحة لكل أسرة، جودة الفاخر بحجم يناسب احتياجاتك اليومية.</p>
+            <a href="products.html" class="product-arrow" aria-label="عرض تفاصيل أرز عبوة صغيرة">
+              عرض التفاصيل
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card reveal reveal-delay-2" id="prod-preview-3">
+          <div class="product-img-wrap">
+            <img
+              src="assets/images/sugar.jpg"
+              alt="سكر أبيض الفاخر"
+              class="product-img"
+              loading="lazy"
+              width="400" height="220"
+            />
+            <span class="product-badge">نقي 100%</span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">سكر أبيض</h3>
+            <p class="product-desc">سكر أبيض نقي فائق الجودة، تحلية مثالية لكل يوم بمعايير دولية معتمدة.</p>
+            <a href="products.html" class="product-arrow" aria-label="عرض تفاصيل سكر أبيض">
+              عرض التفاصيل
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card reveal reveal-delay-3" id="prod-preview-4">
+          <div class="product-img-wrap">
+            <img
+              src="assets/images/pasta.jpg"
+              alt="معكرونة الفاخر Fell 2.5"
+              class="product-img"
+              loading="lazy"
+              width="400" height="220"
+            />
+            <span class="product-badge">قمح فاخر</span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-name">معكرونة فاخر Fell 2.5</h3>
+            <p class="product-desc">معكرونة من قمح عالي الجودة، قوام مثالي وطعم أصيل يناسب كل طبخاتك.</p>
+            <a href="products.html" class="product-arrow" aria-label="عرض تفاصيل المعكرونة">
+              عرض التفاصيل
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align:center; margin-top:2.5rem;">
+        <a href="products.html" class="btn btn-primary" id="view-all-products">عرض جميع المنتجات</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- ══════════════════ COMPANY INFO ══════════════════ -->
+  <section class="section" id="company-info" aria-labelledby="company-info-title">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">البيانات الرسمية</div>
+        <h2 class="section-title" id="company-info-title">معلومات الشركة</h2>
+        <p class="section-subtitle">مرخصون ومسجلون رسمياً وفق الأنظمة الليبية</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card reveal" id="info-license">
+          <div class="info-card-icon" aria-hidden="true">📋</div>
+          <div class="info-card-label">رقم الترخيص</div>
+          <div class="info-card-value">32332</div>
+        </div>
+        <div class="info-card reveal reveal-delay-1" id="info-chamber">
+          <div class="info-card-icon" aria-hidden="true">🏛️</div>
+          <div class="info-card-label">الغرفة التجارية</div>
+          <div class="info-card-value">2099</div>
+        </div>
+        <div class="info-card reveal reveal-delay-2" id="info-commercial">
+          <div class="info-card-icon" aria-hidden="true">📑</div>
+          <div class="info-card-label">السجل التجاري</div>
+          <div class="info-card-value" style="font-size:0.75rem;">05030202528872</div>
+        </div>
+        <div class="info-card reveal reveal-delay-3" id="info-industrial">
+          <div class="info-card-icon" aria-hidden="true">🏭</div>
+          <div class="info-card-label">السجل الصناعي</div>
+          <div class="info-card-value">4167</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer role="contentinfo">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/images/logo.png" alt="شعار المصدر" class="footer-logo" width="44" height="44" loading="lazy" />
+          <span class="footer-brand-name">المصدر للمواد الغذائية</span>
+        </div>
+        <p class="footer-desc">
+          موطن الجودة… الفاخر. نقدم أفضل المنتجات الغذائية في ليبيا منذ عام 2022، بمعايير جودة عالية وصادق.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">روابط سريعة</h3>
+        <nav class="footer-links" aria-label="روابط الفوتر">
+          <a href="index.html"    class="footer-link">الرئيسية</a>
+          <a href="products.html" class="footer-link">المنتجات</a>
+          <a href="contact.html"  class="footer-link">تواصل معنا</a>
+        </nav>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">البيانات الرسمية</h3>
+        <div class="footer-reg-grid">
+          <div class="footer-reg-item">
+            <span class="footer-reg-label">رقم الترخيص</span>
+            <span class="footer-reg-value">32332</span>
+          </div>
+          <div class="footer-reg-item">
+            <span class="footer-reg-label">الغرفة التجارية</span>
+            <span class="footer-reg-value">2099</span>
+          </div>
+          <div class="footer-reg-item">
+            <span class="footer-reg-label">السجل التجاري</span>
+            <span class="footer-reg-value" style="font-size:0.65rem;">05030202528872</span>
+          </div>
+          <div class="footer-reg-item">
+            <span class="footer-reg-label">السجل الصناعي</span>
+            <span class="footer-reg-value">4167</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        © 2024 <span>المصدر للمواد الغذائية</span>. جميع الحقوق محفوظة.
+      </p>
+      <p class="footer-copy" style="direction:ltr;">Al-Masdar Food Company • Libya</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" aria-label="العودة للأعلى" title="العودة للأعلى">↑</button>
+
+  <!-- WhatsApp Float -->
+  <a
+    href="https://wa.me/218918932626"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="تواصل عبر واتساب"
+    id="whatsapp-btn"
+    title="واتساب"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+      <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
